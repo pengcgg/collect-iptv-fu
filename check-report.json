@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07 06:41:03 CST",
-  "elapsed_seconds": 52.6,
+  "generated_at": "2026-12-07 14:47:49 CST",
+  "elapsed_seconds": 63.2,
   "sources": [
     {
       "url": "https://tzdr.com/iptv.txt",
@@ -84,21 +84,21 @@
       "url": "https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8",
       "ok": true,
       "reason": "ok",
-      "entries": 60
+      "entries": 62
     }
   ],
-  "total": 1831,
-  "alive": 283,
-  "dead": 1548,
-  "alive_ratio": 0.1546,
+  "total": 1835,
+  "alive": 174,
+  "dead": 1661,
+  "alive_ratio": 0.0948,
   "protected": false,
   "max_per_channel": 3,
-  "channels": 277,
-  "output_entries": 283,
+  "channels": 171,
+  "output_entries": 174,
   "dead_reasons": {
-    "超时": 1349,
-    "HTTP 403": 192,
-    "子列表/分片不可用": 7
+    "超时": 1458,
+    "HTTP 403": 190,
+    "子列表/分片不可用": 13
   },
   "config": {
     "connect_timeout": 5,
