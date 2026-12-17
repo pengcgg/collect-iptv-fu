@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17 22:56:17 CST",
-  "elapsed_seconds": 61.8,
+  "generated_at": "2026-12-18 04:22:24 CST",
+  "elapsed_seconds": 60.2,
   "sources": [
     {
       "url": "https://tzdr.com/iptv.txt",
@@ -24,7 +24,7 @@
       "url": "https://gh-proxy.com/raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u",
       "ok": true,
       "reason": "ok",
-      "entries": 323
+      "entries": 298
     },
     {
       "url": "http://175.178.251.183:6689/live.m3u",
@@ -52,8 +52,8 @@
     },
     {
       "url": "https://live.zbds.org/tv/iptv4.m3u",
-      "ok": false,
-      "reason": "超时",
+      "ok": true,
+      "reason": "ok",
       "entries": 0
     },
     {
@@ -87,18 +87,18 @@
       "entries": 61
     }
   ],
-  "total": 1829,
-  "alive": 254,
-  "dead": 1575,
-  "alive_ratio": 0.1389,
+  "total": 1820,
+  "alive": 198,
+  "dead": 1622,
+  "alive_ratio": 0.1088,
   "protected": false,
   "max_per_channel": 3,
-  "channels": 249,
-  "output_entries": 254,
+  "channels": 194,
+  "output_entries": 198,
   "dead_reasons": {
-    "超时": 1376,
-    "HTTP 403": 192,
-    "子列表/分片不可用": 7
+    "超时": 1413,
+    "HTTP 403": 191,
+    "子列表/分片不可用": 18
   },
   "config": {
     "connect_timeout": 5,
