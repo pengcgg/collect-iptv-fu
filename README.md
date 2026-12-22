@@ -57,7 +57,7 @@ https://pengcgg.github.io/collect-iptv-fu/
 
 ## ⏱️ Last Run Time
 
-<!-- Last Run Time --> 2026-12-22 19:05:38 CST
+<!-- Last Run Time --> 2026-12-23 02:54:16 CST
 
 ## 🔗 Generated File Link
 
