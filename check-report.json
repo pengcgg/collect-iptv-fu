@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 07:31:51 CST",
+  "generated_at": "2026-12-27 12:45:20 CST",
   "elapsed_seconds": 62.7,
   "sources": [
     {
@@ -24,7 +24,7 @@
       "url": "https://gh-proxy.com/raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u",
       "ok": true,
       "reason": "ok",
-      "entries": 301
+      "entries": 304
     },
     {
       "url": "http://175.178.251.183:6689/live.m3u",
@@ -58,8 +58,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/YueChan/Live/refs/heads/main/IPTV.m3u",
-      "ok": false,
-      "reason": "HTTP 503",
+      "ok": true,
+      "reason": "ok",
       "entries": 0
     },
     {
@@ -87,20 +87,18 @@
       "entries": 60
     }
   ],
-  "total": 1783,
-  "alive": 299,
-  "dead": 1484,
-  "alive_ratio": 0.1677,
+  "total": 1789,
+  "alive": 164,
+  "dead": 1625,
+  "alive_ratio": 0.0917,
   "protected": false,
   "max_per_channel": 3,
-  "channels": 290,
-  "output_entries": 299,
+  "channels": 161,
+  "output_entries": 164,
   "dead_reasons": {
-    "超时": 1245,
-    "HTTP 403": 194,
-    "HTTP 404": 18,
-    "连接失败": 17,
-    "子列表/分片不可用": 10
+    "超时": 1417,
+    "HTTP 403": 191,
+    "子列表/分片不可用": 17
   },
   "config": {
     "connect_timeout": 5,
