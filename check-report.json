@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01 20:17:09 CST",
-  "elapsed_seconds": 61.2,
+  "generated_at": "2027-01-02 06:00:29 CST",
+  "elapsed_seconds": 64.6,
   "sources": [
     {
       "url": "https://tzdr.com/iptv.txt",
@@ -24,7 +24,7 @@
       "url": "https://gh-proxy.com/raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u",
       "ok": true,
       "reason": "ok",
-      "entries": 297
+      "entries": 301
     },
     {
       "url": "http://175.178.251.183:6689/live.m3u",
@@ -84,22 +84,23 @@
       "url": "https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8",
       "ok": true,
       "reason": "ok",
-      "entries": 63
+      "entries": 62
     }
   ],
-  "total": 1785,
-  "alive": 274,
-  "dead": 1511,
-  "alive_ratio": 0.1535,
+  "total": 1788,
+  "alive": 301,
+  "dead": 1487,
+  "alive_ratio": 0.1683,
   "protected": false,
   "max_per_channel": 3,
-  "channels": 270,
-  "output_entries": 274,
+  "channels": 289,
+  "output_entries": 301,
   "dead_reasons": {
-    "超时": 1306,
+    "超时": 1255,
     "HTTP 403": 192,
-    "子列表/分片不可用": 11,
-    "连接失败": 2
+    "HTTP 404": 15,
+    "子列表/分片不可用": 14,
+    "连接失败": 11
   },
   "config": {
     "connect_timeout": 5,
